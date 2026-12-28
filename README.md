@@ -15,7 +15,6 @@ people using them.
 ✈️ **For the family:** a self-hosted trip planner, so vacation logistics live somewhere
 better than a group chat.
 
-🤖 **Lately:** building with Claude Code and finding out how much of my life can be
-an agent with good guardrails.
+🤖 **Lately:** building with a mix of Frontier and Open Source models and finding out how much of my life can be an agent with good guardrails.
 
 📫 Say hi at [ryryryan.com](https://ryryryan.com)
